@@ -1,13 +1,18 @@
-# Hotel Tier List
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
+    <img alt="Hotel Tier List" src="docs/banner-light.png">
+  </picture>
+</h1>
 
 Rank the hotels you know in tiers from **World Class** to **Avoid**, or in tiers you define yourself. The list starts empty: you add your own hotels, then drag them where they belong.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
-  <img alt="Tier list filled with made-up hotel names" src="docs/screenshot.png">
+  <img alt="The app on a computer, where a hotel is being dragged into tier S, and on a phone, where the same hotel is being rated" src="docs/screenshot.png">
 </picture>
 
-_The hotels in the screenshot are made up._
+_The hotels shown are made up._
 
 ## Features
 
